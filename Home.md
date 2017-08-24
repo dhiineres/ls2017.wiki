@@ -1,1 +1,1 @@
-Welcome to the ls2017 wiki!
+Seja bem vind@ à wiki do repositório ls2017!
