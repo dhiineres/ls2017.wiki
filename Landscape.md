@@ -1,9 +1,12 @@
 ###Atividade Sala
-  
-a. 297  
-b. 7  
-c.  
-d.  
+***  
+**a.** 297
+***  
+**b.** 7
+***  
+**c.**  
+***
+**d.**  
 * **App Definition & Development**  
   * **Database & Data Warehouse**
   * **Streaming**
@@ -25,11 +28,11 @@ d.
   * **CI/CD**  
   * **CI/CD Security**  
 * **Public Cloud**
-  
-* **Platforms**
+  * **Platforms**
   * **PaaS/Container Service**
   * **Serverless/Event-based**
 * **Observability & Analysis**
   * **Monitoring**
   * **Logging**
   * **Tracing**
+***
