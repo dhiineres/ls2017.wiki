@@ -1,5 +1,5 @@
 
-  - 91 (por enquanto)  
+  - 91 tecnologias são citadas nos documentos.
 **b. Tecnologias:**  
   - [Tomcat](https://tomcat.apache.org/): Um web service java de código aberto produzido pela organização Apache.
   - [Grails](https://grails.org/): É um framework web de código aberto para a plataforma java. O foco do produto é elevar a produtividade dos desenvolvedores através de seus padrões voltados para convenções acima de configurações. Tem integração suave com a JVM, o que possibilita produtividade ao mesmo tempo em que provê ferramentas de ORM, DSL, programação assíncrona, etc.
@@ -14,11 +14,6 @@
   - [Maven](https://maven.apache.org): É uma ferramenta que auxilia no gerenciamento de dependencias e do ciclo de vida de projetos, realizando compilação, empacotamento, testes e automatizando o processo de geração do sistema. O mesmo também centraliza as informações do projeto, através do arquivo pom.xml.
   - [Groovy](https://groovy-lang.org): É uma linguagem dinâmica de programação da Apache, com capacidade para compilação e codificação estática, para o ambiente Java. Tem a finalidade de melhorar a produtividade através de sua sintaxe concisa e com uma boa curva de aprendizado. 
   - [Dropwizard](http://www.dropwizard.io/1.1.4/docs/): É um framework baseado em Java que agrupa muitas bibliotecas para que você possa criar uma API REST rápida e confiável com facilidade.
-  - []():
-  - []():
----
-  - []():
-  - []():
-  - []():
-  - []():
-  - []():
+  
+**c. Por que usar?**  
+  O uso das ferramentas apresentadas é quase que essencial a um programador java, visto que possibilitam a realização de testes unitários automatizados para os códigos e realizam a integração com outras linguagens de programação e frameworks para aplicações web. Com a devida utilização das mesmas pode-se melhorar tanto a produtividade quanto a qualidade dos produtos e projetos desenvolvidos.
