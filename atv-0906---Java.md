@@ -6,10 +6,10 @@
   - [Cassandra](http://cassandra.apache.org/]): É o banco de dados Apache que une alta disponibilidade com escalabilidade sem comprometer a performance. Sua escalabilidade linear e tolerância a falhas o tornam um produto perfeito para armazenamento de dados críticos.
   - [Hazelcast Jet](https://hazelcast.com/products/jet/): É um sistema distribuído que realiza processamento rápido de grandes volumes de dados. O mesmo possibilita execução parelela, portanto é indicado para execução de aplicações que contenham um fluxo de dados intenso.
   - [Terraform](https://www.terraform.io/): É uma ferramenta de gerenciamento de infraestruturas de produção no formato de código, que possibilita a criação, modificação e melhoria da infraestrutura. O mesmo é indicado para distribuição de APIs entre os membros da equipe, que podem realizar o controle de versão por meio do código gerado.
-  - [OpenShift](https://openshift.io/):
-  - []():
-  - []():
-  - []():
+  - [OpenShift](https://openshift.io/): Ferramenta open source que provê uma integração de DevOps, contendo todas as ferramentas necessárias para analizar, planejar, criar e implantar serviços. 
+  - [Docker](https://www.docker.com/): É um sistema de gerenciamento de aplicações que as trabalha como se fossem conteiners, permitindo que aplicações possam ser utilizadas da mesma forma em máquinas diferentes. É indicado para equipes que produzam softwares com entrega ágil.
+  - [JHipster](https://jhipster.github.io): É uma plataforma de desenvolvimento open source que gera e implanta aplicações web em Spring Boot e Angular e Microsserviços Spring. 
+  - [Framework Spring](https://spring.io): É um framework para construção de projetos java que possibilita injeções de dependencias e integração e processamento de dados com pipelines. É recomendado para uma ampla gama de casos de processamento de dados, desde importação/exportação até análise de dados.
   - []():
 ---
   - []():
