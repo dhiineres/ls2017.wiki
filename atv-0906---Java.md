@@ -10,13 +10,13 @@
   - [Docker](https://www.docker.com/): É um sistema de gerenciamento de aplicações que as trabalha como se fossem conteiners, permitindo que aplicações possam ser utilizadas da mesma forma em máquinas diferentes. É indicado para equipes que produzam softwares com entrega ágil.
   - [JHipster](https://jhipster.github.io): É uma plataforma de desenvolvimento open source que gera e implanta aplicações web em Spring Boot e Angular e Microsserviços Spring. 
   - [Framework Spring](https://spring.io): É um framework para construção de projetos java que possibilita injeções de dependencias e integração e processamento de dados com pipelines. É recomendado para uma ampla gama de casos de processamento de dados, desde importação/exportação até análise de dados.
+  - [Jenkins](https://jenkins.io): É um serviço de integração contínua voltado para projetos em java. O mesmo realiza a build e testes unitários a cada commit, informando a toda a equipe caso haja algum erro durante os testes.
+  - [Maven](https://maven.apache.org): É uma ferramenta que auxilia no gerenciamento de dependencias e do ciclo de vida de projetos, realizando compilação, empacotamento, testes e automatizando o processo de geração do sistema. O mesmo também centraliza as informações do projeto, através do arquivo pom.xml.
+  - [Groovy](https://groovy-lang.org): É uma linguagem dinâmica de programação da Apache, com capacidade para compilação e codificação estática, para o ambiente Java. Tem a finalidade de melhorar a produtividade através de sua sintaxe concisa e com uma boa curva de aprendizado. 
+  - [Dropwizard](http://www.dropwizard.io/1.1.4/docs/): É um framework baseado em Java que agrupa muitas bibliotecas para que você possa criar uma API REST rápida e confiável com facilidade.
+  - []():
   - []():
 ---
-  - []():
-  - []():
-  - []():
-  - []():
-  - []():
   - []():
   - []():
   - []():
