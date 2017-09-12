@@ -3,14 +3,15 @@
 **b. Tecnologias:**  
   - [Tomcat](https://tomcat.apache.org/): Um web service java de código aberto produzido pela organização Apache.
   - [Grails](https://grails.org/): É um framework web de código aberto para a plataforma java. O foco do produto é elevar a produtividade dos desenvolvedores através de seus padrões voltados para convenções acima de configurações. Tem integração suave com a JVM, o que possibilita produtividade ao mesmo tempo em que provê ferramentas de ORM, DSL, programação assíncrona, etc.
-  - [Cassandra](http://cassandra.apache.org/]):
+  - [Cassandra](http://cassandra.apache.org/]): É o banco de dados Apache que une alta disponibilidade com escalabilidade sem comprometer a performance. Sua escalabilidade linear e tolerância a falhas o tornam um produto perfeito para armazenamento de dados críticos.
+  - [Hazelcast Jet](https://hazelcast.com/products/jet/): É um sistema distribuído que realiza processamento rápido de grandes volumes de dados. O mesmo possibilita execução parelela, portanto é indicado para execução de aplicações que contenham um fluxo de dados intenso.
+  - [Terraform](https://www.terraform.io/): É uma ferramenta de gerenciamento de infraestruturas de produção no formato de código, que possibilita a criação, modificação e melhoria da infraestrutura. O mesmo é indicado para distribuição de APIs entre os membros da equipe, que podem realizar o controle de versão por meio do código gerado.
+  - [OpenShift](https://openshift.io/):
   - []():
   - []():
   - []():
   - []():
-  - []():
-  - []():
-  - []():
+---
   - []():
   - []():
   - []():
