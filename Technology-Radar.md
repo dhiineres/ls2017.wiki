@@ -23,5 +23,5 @@ PLN. O wit funciona tanto com entrada de texto como através de comandos de voz 
 
 99. [Physical Web](https://google.github.io/physical-web/): A Web Física é uma experimentação que permite a interação com objetos do mundo através de URL embutidas através de um único clique, o que permite que haja um mapeamento em rede de objetos físicos.
 
-103 [WebRTC](https://webrtc.org/): É uma plataforma de streaming de video que permite a comunicação em tempo real entre navegadores com tecnologias web já estabelecidas no mercado. Tem futuro através de colaboração web com tecnologias de Realidade Virtual e Realidade Aumentada.
+103. [WebRTC](https://webrtc.org/): É uma plataforma de streaming de video que permite a comunicação em tempo real entre navegadores com tecnologias web já estabelecidas no mercado. Tem futuro através de colaboração web com tecnologias de Realidade Virtual e Realidade Aumentada.
 
